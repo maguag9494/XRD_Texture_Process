@@ -1,5 +1,7 @@
 # 🧪 XRD织构数据处理脚本分享
 
+主播大号更换手机没有保存2fa认证登录不上了，以后在这个号更新code
+
 🎙️ 主播是一个晶体取向分析的科研工作者，在这里分享一些 **XRD织构数据处理** 方面的经验与脚本，供大家参考学习。希望能为大家的科研之路添砖加瓦！
 
 ---
@@ -10,7 +12,7 @@
 | 🐟 咸鱼 / 小红书 | **科研麻工**                              | 打广告、更新服务动态                                    |
 | 📱 WeChat    | **KYMG-3**                              | 可交流经验、供数据处理绘图等服务（非公益）              |
 | 🖥️ Bilibili       |[**@KYMG-3**](https://www.bilibili.com/video/BV1cTKzzCEHr/?share_source=copy_web&vd_source=d5b86642481f5d3b16cf56b2ba1b656a)                              | 更新教学视频、数据处理实例等        |
-| 🔗 GitHub    | [**@maguag**](https://github.com/maguag/XRD_Texture_Process) | 脚本与项目代码在这里分享         |
+| 🔗 GitHub    | [**@maguag**](https://github.com/maguag9494/XRD_Texture_Process) | 脚本与项目代码在这里分享         |
 
 
 ---
